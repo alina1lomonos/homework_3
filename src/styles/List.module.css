@@ -1,0 +1,39 @@
+.listContainer {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid #4a07af;
+    border-radius: 5px;
+    background-color: #bac7f9;
+}
+
+.personList {
+    list-style-type: none;
+    padding: 0;
+}
+
+.personItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    border: 1px solid #4a07af;
+    border-radius: 5px;
+    background-color: #fff;
+    width: 300px;
+    margin-bottom: 10px;
+}
+
+.listBtn {
+    padding: 5px 10px;
+    border: 1px solid #da049a;
+    border-radius: 3px;
+    background: none;
+    color: #da049a;
+    cursor: pointer;
+}
